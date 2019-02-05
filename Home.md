@@ -12,13 +12,13 @@ Our project consists in creating a DataBase Management System from Scratch. For 
 * Each table will store info corresponding to names, email, phone number and age of a person
 * Format: TXT and data separated by ";"
 
-**- Functions: **
+**- Functions:**
 
 * Using the File System Abstraction: Create, load, drop, save, open, close, update
 * Queries are executed from the client
 * Database applies changes after the execution of every query
 
-**- Structure: **
+**- Structure:**
 
 * One library for the engine
 * One library for parsing the queries
